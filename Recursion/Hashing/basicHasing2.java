@@ -7,7 +7,7 @@ public class basicHasing2 {
 	System.out.print("Enter the string(all lower case): ");
 	    String str = sc.nextLine();
 	    
-	    int[] hash = new int[26];
+	    int[] hash = new int[26]; 
 	    for(int i =0; i<str.length(); i++){
 	        hash[(str.charAt(i))-'a']++; 
 	    }

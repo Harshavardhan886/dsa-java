@@ -42,21 +42,23 @@ public class SecondLargestNum
 
 // Method 3: Optimal soln
 
-public class SecondLargestNum
-{
-	public static void main(String[] args) {
-	    int[] arr = {1,2,4,7,7,5};
-		int Lnum = arr[0];
-		int SLnum = -1; 
-		for(int i = 1; i<arr.length; i++){
-		    if(Lnum<arr[i]){
+public class SecondLargestNum {
+    public static void main(String[] args) {
+        int[] arr = {1, 2, 4, 6, 7, 3};
+
+        int Lnum = arr[0];
+        int SLnum = -1;
+
+        for (int i = 1; i < arr.length; i++) {
+            if (Lnum < arr[i]) {
                 SLnum = Lnum;
                 Lnum = arr[i];
             }
-            if(Lnum > arr[i]){
+            else if (Lnum > arr[i] && SLnum < arr[i]) {
                 SLnum = arr[i];
             }
-		}
-		System.out.println("The second Largest number is: "+SLnum);
-	}
+        }
+
+        System.out.println("The second Largest number is: " + SLnum);
+    }
 }
